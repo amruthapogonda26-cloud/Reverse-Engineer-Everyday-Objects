@@ -1,0 +1,5 @@
+# Phase 2 Frontend & Interactive UI Dependencies
+# (AI LLM SDKs and PostgreSQL/SQLAlchemy will be added in Phases 3 and 4)
+streamlit>=1.63.0
+pillow>=12.0.0
+numpy>=2.0.0

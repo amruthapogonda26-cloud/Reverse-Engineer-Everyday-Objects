@@ -1,0 +1,44 @@
+<div class="dt-studio">
+  <div class="dt-topbar">
+    <div class="dt-badge">
+      <span class="dt-dot"></span>
+      <span id="dt-badge-text">Interactive 3D Reference Assembly &mdash; mapped to detected object category</span>
+    </div>
+    <div class="dt-toolbar">
+      <button type="button" class="dt-tool-btn active" id="dt-btn-labels" title="Toggle 3D callout pins">Labels</button>
+      <button type="button" class="dt-tool-btn" id="dt-btn-xray" title="Make outer housing transparent">X-ray</button>
+      <button type="button" class="dt-tool-btn" id="dt-btn-isolate" title="Isolate selected part">Isolate</button>
+      <button type="button" class="dt-tool-btn active" id="dt-btn-spin" title="Toggle 360° auto-spin">Spin</button>
+      <button type="button" class="dt-tool-btn" id="dt-btn-reset" title="Reset camera & explode">Reset</button>
+    </div>
+  </div>
+
+  <div class="dt-viewport" id="dt-viewport">
+    <div class="dt-loading" id="dt-loading">
+      <div class="dt-spinner"></div>
+      <div>Building 3D reference assembly...</div>
+    </div>
+
+    <canvas class="dt-canvas" id="dt-canvas"></canvas>
+    <svg class="dt-leaders" id="dt-leaders" xmlns="http://www.w3.org/2000/svg"></svg>
+    <div class="dt-pins" id="dt-pins"></div>
+
+    <div class="dt-minicard hidden" id="dt-minicard">
+      <div class="dt-minicard-top">
+        <span class="dt-minicard-vis" id="dt-mc-vis">VISIBLE</span>
+        <button type="button" class="dt-minicard-close" id="dt-mc-close" title="Clear selection">&times;</button>
+      </div>
+      <div class="dt-minicard-title" id="dt-mc-title">Part Name</div>
+      <div class="dt-minicard-desc" id="dt-mc-desc">One-line part function appears here.</div>
+    </div>
+  </div>
+
+  <div class="dt-bottombar">
+    <span class="dt-hint" id="dt-status-hint">Drag: 360&deg; rotate &bull; Scroll: zoom &bull; Right-drag: pan &bull; Click pin or part</span>
+    <div class="dt-explode-wrap">
+      <label for="dt-explode-range" class="dt-explode-label">Explode</label>
+      <input id="dt-explode-range" type="range" min="0" max="100" value="0" class="dt-slider" />
+      <span id="dt-explode-val" class="dt-explode-val">0%</span>
+    </div>
+  </div>
+</div>

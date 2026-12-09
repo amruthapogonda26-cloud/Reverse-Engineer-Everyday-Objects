@@ -1,0 +1,391 @@
+/* ==========================================================================
+   Reverse Engineer Everyday Objects — Modern Dark Studio Design System
+   Verified against Streamlit 1.63 DOM testids & st-key-* container classes
+   ========================================================================== */
+
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"] {
+    background:
+        radial-gradient(ellipse 65% 45% at 10% -5%, rgba(14, 165, 233, 0.14), transparent 60%),
+        radial-gradient(ellipse 55% 40% at 92% 6%, rgba(139, 92, 246, 0.12), transparent 58%),
+        radial-gradient(ellipse 50% 45% at 50% 100%, rgba(34, 211, 238, 0.06), transparent 65%),
+        #070B14 !important;
+}
+
+[data-testid="stHeader"] {
+    background: rgba(7, 11, 20, 0.82) !important;
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+/* Smooth tactile transitions on Streamlit 1.63 buttons */
+[data-testid="stBaseButton-primary"],
+[data-testid="stBaseButton-secondary"],
+button[kind="primary"],
+button[kind="secondary"] {
+    transition: border-color 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.16s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+[data-testid="stBaseButton-primary"],
+button[kind="primary"] {
+    background: linear-gradient(135deg, #0284C7 0%, #4F46E5 100%) !important;
+    border: 1px solid rgba(56, 189, 248, 0.45) !important;
+    box-shadow: 0 4px 18px rgba(2, 132, 199, 0.28) !important;
+    font-weight: 600 !important;
+}
+
+[data-testid="stBaseButton-primary"]:hover,
+button[kind="primary"]:hover {
+    box-shadow: 0 8px 26px rgba(56, 189, 248, 0.44) !important;
+    transform: translateY(-1px);
+}
+
+[data-testid="stBaseButton-secondary"]:hover,
+button[kind="secondary"]:hover {
+    border-color: rgba(56, 189, 248, 0.48) !important;
+    box-shadow: 0 4px 14px rgba(14, 165, 233, 0.15) !important;
+    transform: translateY(-1px);
+}
+
+/* Glassmorphism styling for keyed containers in Streamlit 1.63 */
+[class*="st-key-re_card_"],
+[class*="st-key-idle_card_"],
+[class*="st-key-active_card_"],
+.st-key-selected_inspector {
+    background: rgba(15, 23, 42, 0.62) !important;
+    border-radius: 12px !important;
+    transition: border-color 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+}
+
+[class*="st-key-re_card_"]:hover,
+[class*="st-key-idle_card_"]:hover {
+    border-color: rgba(56, 189, 248, 0.36) !important;
+    box-shadow: 0 10px 26px rgba(2, 6, 23, 0.42);
+}
+
+/* Active component card & detail inspector glow */
+[class*="st-key-active_card_"],
+.st-key-selected_inspector {
+    border-color: rgba(56, 189, 248, 0.68) !important;
+    background: rgba(14, 116, 144, 0.16) !important;
+    box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.24), 0 14px 32px rgba(2, 132, 199, 0.20) !important;
+}
+
+/* Hero landing container */
+.re-hero {
+    background: linear-gradient(
+        135deg,
+        rgba(15, 23, 42, 0.94) 0%,
+        rgba(30, 41, 59, 0.74) 52%,
+        rgba(14, 116, 144, 0.25) 100%
+    );
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    border-radius: 18px;
+    padding: 1.75rem 1.85rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 18px 42px rgba(2, 6, 23, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.re-hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #38BDF8;
+    background: rgba(14, 165, 233, 0.13);
+    border: 1px solid rgba(56, 189, 248, 0.32);
+    border-radius: 999px;
+    padding: 0.25rem 0.76rem;
+    margin-bottom: 0.8rem;
+}
+
+.re-hero-title {
+    font-size: clamp(1.8rem, 3.1vw, 2.6rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    margin: 0 0 0.65rem 0;
+    background: linear-gradient(95deg, #F8FAFC 0%, #7DD3FC 48%, #C4B5FD 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.re-hero-subtitle {
+    color: #CBD5E1;
+    font-size: 1.01rem;
+    line-height: 1.58;
+    margin: 0;
+    max-width: 56rem;
+}
+
+/* Friendly onboarding banner */
+.re-onboard {
+    background: linear-gradient(90deg, rgba(14, 165, 233, 0.11), rgba(139, 92, 246, 0.11));
+    border: 1px solid rgba(56, 189, 248, 0.24);
+    border-radius: 12px;
+    padding: 0.82rem 1.05rem;
+    margin: 0.55rem 0 0.9rem 0;
+    color: #E2E8F0;
+    font-size: 0.91rem;
+    line-height: 1.5;
+}
+
+/* Frosted info / feature cards */
+.re-card {
+    background: rgba(15, 23, 42, 0.72);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 14px;
+    padding: 1.15rem 1.2rem;
+    height: 100%;
+    box-shadow: 0 8px 24px rgba(2, 6, 23, 0.32);
+    transition: border-color 0.2s ease;
+}
+
+.re-card:hover {
+    border-color: rgba(56, 189, 248, 0.36);
+}
+
+.re-card-step {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #38BDF8;
+    margin-bottom: 0.4rem;
+}
+
+.re-card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #F8FAFC;
+    margin: 0 0 0.38rem 0;
+}
+
+.re-card-text {
+    font-size: 0.89rem;
+    color: #94A3B8;
+    line-height: 1.52;
+    margin: 0;
+}
+
+/* Uniform card teaser height on Home Quick Start */
+.re-sample-summary {
+    color: #94A3B8;
+    font-size: 0.87rem;
+    line-height: 1.48;
+    min-height: 3.9rem;
+    margin: 0.35rem 0 0.55rem 0;
+}
+
+/* Student-friendly "Plain English" and "Think of this like..." callouts */
+.re-plain-box {
+    background: rgba(14, 165, 233, 0.09);
+    border-left: 3px solid #38BDF8;
+    border-radius: 0 10px 10px 0;
+    padding: 0.7rem 0.95rem;
+    margin: 0.5rem 0;
+    color: #E2E8F0;
+    font-size: 0.91rem;
+    line-height: 1.5;
+}
+
+.re-analogy-box {
+    background: rgba(139, 92, 246, 0.10);
+    border-left: 3px solid #A78BFA;
+    border-radius: 0 10px 10px 0;
+    padding: 0.7rem 0.95rem;
+    margin: 0.5rem 0;
+    color: #EDE9FE;
+    font-size: 0.90rem;
+    line-height: 1.5;
+}
+
+/* Drag & drop upload area polish */
+[data-testid="stFileUploaderDropzone"] {
+    background: rgba(15, 23, 42, 0.78) !important;
+    border: 1.5px dashed rgba(56, 189, 248, 0.45) !important;
+    border-radius: 14px !important;
+    padding: 1rem 1.15rem !important;
+}
+
+[data-testid="stFileUploaderDropzone"]:hover {
+    border-color: #38BDF8 !important;
+    background: rgba(14, 165, 233, 0.09) !important;
+}
+
+/* Pill badges */
+.re-badge-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin: 0.2rem 0 0.45rem 0;
+}
+
+.re-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.74rem;
+    font-weight: 600;
+    border-radius: 999px;
+    padding: 0.22rem 0.68rem;
+    margin-right: 0.15rem;
+    margin-bottom: 0.15rem;
+    cursor: default;
+}
+
+.re-pill-photo {
+    background: rgba(56, 189, 248, 0.14);
+    color: #38BDF8;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.re-pill-3d {
+    background: rgba(167, 139, 250, 0.16);
+    color: #C4B5FD;
+    border: 1px solid rgba(167, 139, 250, 0.38);
+}
+
+.re-pill-material {
+    background: rgba(45, 212, 191, 0.12);
+    color: #5EEAD4;
+    border: 1px solid rgba(45, 212, 191, 0.30);
+}
+
+.re-vis-pill {
+    background: rgba(16, 185, 129, 0.14);
+    color: #34D399;
+    border: 1px solid rgba(52, 211, 153, 0.34);
+}
+
+.re-inf-pill {
+    background: rgba(245, 158, 11, 0.14);
+    color: #FBBF24;
+    border: 1px solid rgba(251, 191, 36, 0.34);
+}
+
+.re-conf-high {
+    background: rgba(16, 185, 129, 0.18);
+    color: #6EE7B7;
+    border: 1px solid rgba(16, 185, 129, 0.48);
+}
+
+.re-conf-medium {
+    background: rgba(245, 158, 11, 0.18);
+    color: #FCD34D;
+    border: 1px solid rgba(245, 158, 11, 0.48);
+}
+
+.re-conf-low {
+    background: rgba(244, 63, 94, 0.16);
+    color: #FDA4AF;
+    border: 1px solid rgba(167, 139, 250, 0.45);
+}
+
+.re-diff-pill {
+    background: rgba(99, 102, 241, 0.15);
+    color: #C7D2FE;
+    border: 1px solid rgba(129, 140, 248, 0.34);
+}
+
+/* Comparison takeaway & clean table */
+.re-takeaway-card {
+    background: linear-gradient(135deg, rgba(14, 165, 233, 0.12), rgba(139, 92, 246, 0.12));
+    border: 1px solid rgba(56, 189, 248, 0.34);
+    border-radius: 14px;
+    padding: 0.95rem 1.15rem;
+    margin: 0.65rem 0 0.95rem 0;
+    color: #E2E8F0;
+    line-height: 1.55;
+}
+
+.re-compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(15, 23, 42, 0.68);
+    border: 1px solid rgba(148, 163, 184, 0.20);
+    border-radius: 14px;
+    overflow: hidden;
+    font-size: 0.9rem;
+}
+
+.re-compare-table th {
+    text-align: left;
+    padding: 0.85rem 1rem;
+    background: rgba(30, 41, 59, 0.85);
+    color: #F8FAFC;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.22);
+    font-weight: 600;
+}
+
+.re-compare-table td {
+    padding: 0.8rem 1rem;
+    color: #CBD5E1;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.11);
+    vertical-align: top;
+    line-height: 1.48;
+}
+
+.re-compare-table tr:last-child td {
+    border-bottom: none;
+}
+
+.re-compare-table td:first-child {
+    color: #94A3B8;
+    font-weight: 600;
+    width: 22%;
+}
+
+/* Step indicator card */
+.re-step-banner {
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.94), rgba(30, 41, 59, 0.76));
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    border-radius: 16px;
+    padding: 1.35rem 1.45rem;
+    box-shadow: 0 12px 30px rgba(2, 6, 23, 0.4);
+}
+
+/* Epistemic transparency notice (full + compact variants) */
+.re-disclaimer {
+    background: rgba(245, 158, 11, 0.09);
+    border: 1px solid rgba(245, 158, 11, 0.24);
+    border-left: 3px solid #F59E0B;
+    border-radius: 10px;
+    padding: 0.7rem 0.98rem;
+    font-size: 0.86rem;
+    color: #E2E8F0;
+    margin: 0.45rem 0 0.85rem 0;
+    line-height: 1.48;
+}
+
+.re-compact-notice {
+    background: rgba(15, 23, 42, 0.65);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-left: 3px solid #F59E0B;
+    border-radius: 8px;
+    padding: 0.45rem 0.85rem;
+    font-size: 0.81rem;
+    color: #CBD5E1;
+    margin: 0.2rem 0 0.75rem 0;
+}
+
+/* Responsive polish */
+@media (max-width: 768px) {
+    .re-hero {
+        padding: 1.2rem 1.05rem;
+    }
+    .re-step-banner {
+        padding: 1.05rem;
+    }
+    .re-sample-summary {
+        min-height: auto;
+    }
+}
